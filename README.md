@@ -13,7 +13,7 @@ Multiple VBox devices can be configured via Kodi PVR since Kodi 20 (Nexus). To s
 
 ### Linux
 
-1. `git clone --branch master https://github.com/xbmc/xbmc.git`
+1. `git clone --branch Piers https://github.com/xbmc/xbmc.git`
 2. `git clone https://github.com/kodi-pvr/pvr.vbox.git`
 3. `cd pvr.vbox && mkdir build && cd build`
 4. `cmake -DADDONS_TO_BUILD=pvr.vbox -DADDON_SRC_PREFIX=../.. -DCMAKE_BUILD_TYPE=Debug -DCMAKE_INSTALL_PREFIX=../../xbmc/kodi-build/addons -DPACKAGE_ZIP=1 ../../xbmc/cmake/addons`
