@@ -19,6 +19,7 @@
     <summary lang="af_ZA">PVR byvoegsel vir VBox Home TV Gateways</summary>
     <summary lang="bg_BG">Клиент за ПВР за „VBox Home TV Gateways“</summary>
     <summary lang="bs_BA">PVR dodatak za VBox Home TV Gateway uređaje</summary>
+    <summary lang="ca_ES">Complement PVR per a les passarel·les VBox Home TV</summary>
     <summary lang="cs_CZ">Doplněk PVR pro VBox Home TV Gateways</summary>
     <summary lang="da_DK">PVR addon til VBOX Home TV Gateways</summary>
     <summary lang="de_DE">PVR Addon für VBox Home TV Zugang</summary>
@@ -63,6 +64,7 @@
     <description lang="af_ZA">Hierdie is &apos;n PVR byvoegsel om met VBox Communications&apos; XTi TV Gateways te koppel. Dit ondersteun al die basiese funksionaliteit wat jy sal verwag, soos kyk, opneem en tydskuif. Addisioneel ondersteun dit die aanvul van die oor-die-lug gids data met eksterne XMLTV data.</description>
     <description lang="bg_BG">Това е добавка за ПВР за връзка с устройствата „XTi TV Gateway“ на „VBox Communications“. Тя поддържа цялата основна функционалност, която може да се очаква, като: гледане, записване и отместване във времето. Освен това, тя поддържа и обогатяване на справочника, достъпен чрез телевизионния сигнал, с данни от външен източник, използващ формата XMLTV.</description>
     <description lang="bs_BA">Ovo je PVR dodatak za povezivanje sa XTi TV Gateway uređajima kompanije VBox Communications. Podržava sve osnovne funkcionalnosti koje biste očekivali, kao što su gledanje, snimanje i pomjeranje vremena. Pored toga, podržava i proširenje podataka vodiča koji se prenose putem etera eksternim XMLTV podacima.</description>
+    <description lang="ca_ES">Aquest és un complement PVR per connectar-se a les passarel·les de TV XTi de VBox Communications. Admet totes les funcions bàsiques que podeu esperar, com ara mirar, enregistrar i fer salts en el temps. A més, permet complementar les dades de la guia emeses per ones hertzianes amb dades XMLTV externes.</description>
     <description lang="cs_CZ">Toto je doplněk PVR pro propojení se zařízeními XTi TV Gateway společnosti VBox Communications. Podporuje všechny základní funkce, které byste očekávali, například sledování, nahrávání a časový posun. Navíc podporuje rozšíření vysílaných dat TV programu o externí data XMLTV.</description>
     <description lang="da_DK">Dette er et PVR add-on, der kommunikerer med VBox Communications XTi TV Gateways. Det understøtter alle grundlæggende funktioner, som f.eks. visning, optagelse og tidsforskydning. Derudover understøtter det luftbåret guidedata med eksterne XMLTV data.</description>
     <description lang="de_DE">Mit diesem Addon ist es möglich sich mit VBox Kommunikation XTiTv Zugängen zu verbinden. Es unterstützt dabei die Grundeinstellungen, wie anschauen, Aufnahme und Timeshift. Zusätzlich wird das vergrößern der Over the air Programmdaten mit externen XMLTV Daten unterstützt.</description>
