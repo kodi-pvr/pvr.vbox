@@ -14,6 +14,7 @@
 #include "Recording.h"
 #include "SeriesRecording.h"
 
+#include <cstdlib>
 #include <functional>
 
 namespace vbox
